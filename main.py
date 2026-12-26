@@ -8,8 +8,8 @@ MIN_CHARS = 1
 MAX_CHARS = 140
 
 ENTRY = (
-    "Their typing dots blinked for 28 seconds, then died—I'm still "
-    "holding a forkful of lo mein at half-mast."
+    "Their typing dots blinked for 43 seconds, then stopped—over the sink, "
+    "I lowered my forkful of lo mein to half-mast."
 )
 
 
