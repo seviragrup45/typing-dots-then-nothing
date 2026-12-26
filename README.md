@@ -8,7 +8,7 @@ Entry for **Typing Dots, Then Nothing: The One-Liner Contest**.
 
 ## Entry
 
-> Their typing dots blinked for 28 seconds, then died—I'm still holding a forkful of lo mein at half-mast.
+> Their typing dots blinked for 43 seconds, then stopped—over the sink, I lowered my forkful of lo mein to half-mast.
 
 ## How to Run
 
